@@ -1,13 +1,13 @@
 
 ---
 
-## 📘 `ashiq_feature/README.md`
+## 📘 `humayun_feature/README.md`
 
 ```markdown
-# 🧩 ashiq_feature
+# 🧩 humayun_feature
 
 ## 🚀 Overview
-`ashiq_feature` is a **Flutter Clean Architecture Feature Generator** that creates a fully structured feature module — including `data`, `domain`, and `presentation` layers — and **automatically injects dependencies** into your main injector file.
+`humayun_feature` is a **Flutter Clean Architecture Feature Generator** that creates a fully structured feature module — including `data`, `domain`, and `presentation` layers — and **automatically injects dependencies** into your main injector file.
 ```
 ---
 
@@ -60,10 +60,10 @@ lib/
 
 ### 1 Add the brick
 ```
-mason add ashiq_feature
+mason add humayun_feature
 ```
 
 ### 2 Add the brick
 ```
-mason make ashiq_feature
+mason make humayun_feature
 ```

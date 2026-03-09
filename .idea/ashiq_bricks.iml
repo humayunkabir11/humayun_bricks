@@ -3,12 +3,12 @@
   <component name="NewModuleRootManager" inherit-compiler-output="true">
     <exclude-output />
     <content url="file://$MODULE_DIR$">
-      <excludeFolder url="file://$MODULE_DIR$/ashiq_feature/hooks/.dart_tool" />
-      <excludeFolder url="file://$MODULE_DIR$/ashiq_feature/hooks/.pub" />
-      <excludeFolder url="file://$MODULE_DIR$/ashiq_feature/hooks/build" />
-      <excludeFolder url="file://$MODULE_DIR$/ashiq_project/hooks/.dart_tool" />
-      <excludeFolder url="file://$MODULE_DIR$/ashiq_project/hooks/.pub" />
-      <excludeFolder url="file://$MODULE_DIR$/ashiq_project/hooks/build" />
+      <excludeFolder url="file://$MODULE_DIR$/humayun_feature/hooks/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/humayun_feature/hooks/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/humayun_feature/hooks/build" />
+      <excludeFolder url="file://$MODULE_DIR$/humayun_project/hooks/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/humayun_project/hooks/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/humayun_project/hooks/build" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />

@@ -1,7 +1,7 @@
-# 🧱 ashiq_project
+# 🧱 humayun_project
 
 ## 🚀 Overview
-`ashiq_project` is a **Flutter Clean Architecture Starter Template** that bootstraps a new Flutter app with:
+`humayun_project` is a **Flutter Clean Architecture Starter Template** that bootstraps a new Flutter app with:
 - A scalable and modular folder structure  
 - Built-in **dependency injection**  
 - Pre-configured **networking**, **local storage**, and **core utilities**  
